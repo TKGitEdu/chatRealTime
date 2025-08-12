@@ -1,0 +1,3 @@
+# Common properties can go here, but datasource and JPA properties
+# will be managed in profile-specific files (e.g., application-local.yml, application-docker.yml)
+# to avoid conflicts and ensure clarity.

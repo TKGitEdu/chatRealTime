@@ -1,0 +1,14 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/chat
+    username: chat
+    password: changeme # Default password from original docker-compose
+  jpa:
+    hibernate:
+      ddl-auto: none # Will be controlled by Flyway
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+  flyway:
+    enabled: true
